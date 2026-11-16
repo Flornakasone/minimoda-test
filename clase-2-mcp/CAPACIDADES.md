@@ -26,6 +26,7 @@ Codex creó el caso de prueba con el formato requerido y lo guardó en la carpet
 
 - **Setup:** tuve inconvenientes de acceso y configuración que me demoraron al inicio. Codex no podía resolverlos solo: me ofrecía hacerlo manualmente, indicándome qué agregar y en qué lugar. Después de algunos prompts logré que me dijera concretamente todo lo que faltaba y cómo resolverlo.
 - **Sandbox:** Codex no pudo instalar las dependencias ni registrar el servidor por sí solo, porque su entorno no tenía red ni permisos de escritura en la configuración. Esos pasos los hice yo desde la terminal.
+- **Datos inventados:** el caso que generó mi MCP usó datos genéricos que no existen en MiniModa (remera básica, talle M, color negro, cantidad 2) y pasos de elegir variante y cantidad que la pantalla no tiene. El MCP guarda lo que el agente le manda, sin validarlo contra la tienda. Corregí el caso a mano con el producto real de las capturas (Body Manga Larga Estrellitas, $8.500, stock 12). Todo caso generado hay que revisarlo contra la página antes de usarlo.
 - **Supervisión:** tuve que estar atenta a la ejecución para aceptar los accesos que solicitaba Codex, por lo que no es un proceso del todo desatendido.
 
 ## 4. Conclusión
